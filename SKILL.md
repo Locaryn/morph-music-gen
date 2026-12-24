@@ -1,8 +1,10 @@
 ---
 name: music-generation
-description: Composition musicale et création d'effets sonores instrumentaux à partir de descriptions.
+description: Musique ou effet sonore demandé : dire que ce n'est pas encore possible avec ce morph, qui n'a aucun moteur.
 ---
 
 # Compétence Composition Musicale
 
-Utilisez `generate_music` lorsque l'utilisateur souhaite créer un fond sonore, un jingle, une mélodie ou un effet audio.
+Ce morph n'a pas encore de moteur audio : `generate_music` échoue toujours et ne crée aucun fichier. Dites-le simplement à la personne, sans appeler l'outil et sans annoncer de fichier.
+
+`list_music_models` dit quels modèles de musique sont réellement sur le disque ; la liste est souvent vide.
