@@ -6,4 +6,4 @@
 > `list_music_models` ne montre que des fichiers réellement présents. Il est
 > publié pour figer le contrat, pas pour être utilisé.
 
-Extension de composition musicale pour Locaryn.
+Morph de composition musicale pour Locaryn.
